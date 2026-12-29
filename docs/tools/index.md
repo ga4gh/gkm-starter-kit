@@ -17,6 +17,12 @@ Implementers need tools to construct, validate, and work with GKM-standard data.
     Use the Python package for loading, exploring, and exchanging GKM
     Bundles, schemas, and the genomic knowledge objects they contain.
 
+- :material-dna: [**Sequence illustration skills**](https://github.com/larrybabb/genomics-tools/blob/main/skills/README.md)
+
+    Use these Claude skills to draw VRS objects beside the sequences they describe,
+    breakends, and genome-to-protein alignments. They are maintained separately by
+    Larry Babb.
+
 </div>
 
 !!! note "GKM tools are optional"
