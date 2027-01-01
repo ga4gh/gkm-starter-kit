@@ -13,7 +13,8 @@ The project is organized around three pillars:
 
 - **Data** — GKM Bundles from participating producers
 - **Tools** — Python tools for constructing and validating GKM models, and for loading,
-  exploring, and exchanging GKM Bundles, schemas, and genomic knowledge objects
+  exploring, and exchanging GKM Bundles, schemas, and genomic knowledge objects,
+  plus [Claude skills](skills/README.md) for illustrating variants and sequences
 - **User stories** — examples of projects using GKM standards
 
 Start with the **[GKM Starter Kit documentation](https://ga4gh.github.io/gkm-starter-kit/)**.

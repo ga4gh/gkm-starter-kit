@@ -1,0 +1,57 @@
+{
+ "id": "ga4gh:DM.FgF9j9ccY1i6_8n9ZSqELXetjE6DgJhf",
+ "type": "DerivativeMolecule",
+ "components": [
+  {
+   "type": "Terminus",
+   "location": {
+    "type": "SequenceLocation",
+    "sequenceReference": {
+     "id": "NC_000009.12",
+     "type": "SequenceReference",
+     "refgetAccession": "SQ.KEO-4XBcm1cxeo_DIQ8_ofqGUkp4iZhI"
+    },
+    "start": 0
+   }
+  },
+  {
+   "type": "TraversalBlock",
+   "orientation": "forward",
+   "component": {
+    "type": "Adjacency",
+    "adjoinedSequences": [
+     {
+      "type": "SequenceLocation",
+      "sequenceReference": {
+       "id": "NC_000009.12",
+       "type": "SequenceReference",
+       "refgetAccession": "SQ.KEO-4XBcm1cxeo_DIQ8_ofqGUkp4iZhI"
+      },
+      "end": 130854063
+     },
+     {
+      "type": "SequenceLocation",
+      "sequenceReference": {
+       "id": "NC_000022.11",
+       "type": "SequenceReference",
+       "refgetAccession": "SQ.7B7SHsmchAR0dFcDCuSFjJAo7tX87krQ"
+      },
+      "start": 23290412
+     }
+    ]
+   }
+  },
+  {
+   "type": "Terminus",
+   "location": {
+    "type": "SequenceLocation",
+    "sequenceReference": {
+     "id": "NC_000022.11",
+     "type": "SequenceReference",
+     "refgetAccession": "SQ.7B7SHsmchAR0dFcDCuSFjJAo7tX87krQ"
+    },
+    "end": 50818468
+   }
+  }
+ ]
+}
