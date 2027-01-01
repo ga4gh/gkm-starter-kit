@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1515" height="556" viewBox="0 0 1515 556" font-family="Liberation Sans, Arial, Helvetica, sans-serif"><defs><linearGradient id="gap"><stop offset="0" stop-color="#e2e2e2"/><stop offset=".5" stop-color="#b8b8b8"/><stop offset="1" stop-color="#e2e2e2"/></linearGradient></defs><rect width="100%" height="100%" fill="#fff"/><text x="24.0" y="34.0" font-size="20" text-anchor="start" fill="#000" font-weight="bold">HBB: genome to protein</text>
+<text x="24.0" y="54.0" font-size="11.5" text-anchor="start" fill="#444">HBB is transcribed from the reverse (−) strand of NC_000011.10.</text>
+<text x="24.0" y="70.0" font-size="11.5" text-anchor="start" fill="#444">Inter-residue numbers sit between residues and start at 0. Residue numbers sit over residues and start at 1 (HGVS).</text>
+<text x="165.0" y="114.0" font-size="12" text-anchor="end" fill="#000" font-weight="bold">Chromosome 11</text>
+<text x="165.0" y="127.0" font-size="10" text-anchor="end" fill="#555">135,086,622 bp</text>
+<rect x="215.0" y="106.0" width="1240.0" height="5.0" fill="#000" stroke="none" stroke-width="1"/>
+<rect x="215.0" y="116.0" width="1240.0" height="5.0" fill="#000" stroke="none" stroke-width="1"/>
+<text x="207.0" y="111.0" font-size="10" text-anchor="end" fill="#000">5'</text>
+<text x="1463.0" y="111.0" font-size="10" text-anchor="start" fill="#000">3'</text>
+<text x="207.0" y="123.0" font-size="10" text-anchor="end" fill="#000">3'</text>
+<text x="1463.0" y="123.0" font-size="10" text-anchor="start" fill="#000">5'</text>
+<line x1="263.0" y1="100.0" x2="263.0" y2="127.0" stroke="#7b3f8c" stroke-width="2.5"/>
+<line x1="263.0" y1="130.0" x2="237.0" y2="130.0" stroke="#7b3f8c" stroke-width="1.5"/>
+<path d="M237.0 126 l-9 4 l9 4z" fill="#fff" stroke="#7b3f8c"/>
+<text x="223.0" y="134.0" font-size="12" text-anchor="end" fill="#7b3f8c" font-weight="bold" font-style="italic">HBB</text>
+<polygon points="263.0,134.0 263.5,134.0 1455.0,184.0 215.0,184.0" fill="#f1eaf3"/>
+<text x="165.0" y="214.0" font-size="12" text-anchor="end" fill="#000" font-weight="bold">HBB locus, to scale</text>
+<text x="165.0" y="227.0" font-size="10" text-anchor="end" fill="#555">1,608 bp, chromosome direction</text>
+<line x1="215.0" y1="210.0" x2="1455.0" y2="210.0" stroke="#000" stroke-width="1.5"/>
+<path d="M249.0 207 L246.0 210 L249.0 213" fill="none" stroke="#777"/>
+<path d="M280.0 207 L277.0 210 L280.0 213" fill="none" stroke="#777"/>
+<path d="M311.0 207 L308.0 210 L311.0 213" fill="none" stroke="#777"/>
+<path d="M342.0 207 L339.0 210 L342.0 213" fill="none" stroke="#777"/>
+<path d="M373.0 207 L370.0 210 L373.0 213" fill="none" stroke="#777"/>
+<path d="M404.0 207 L401.0 210 L404.0 213" fill="none" stroke="#777"/>
+<path d="M435.0 207 L432.0 210 L435.0 213" fill="none" stroke="#777"/>
+<path d="M466.0 207 L463.0 210 L466.0 213" fill="none" stroke="#777"/>
+<path d="M497.0 207 L494.0 210 L497.0 213" fill="none" stroke="#777"/>
+<path d="M528.0 207 L525.0 210 L528.0 213" fill="none" stroke="#777"/>
+<path d="M559.0 207 L556.0 210 L559.0 213" fill="none" stroke="#777"/>
+<path d="M590.0 207 L587.0 210 L590.0 213" fill="none" stroke="#777"/>
+<path d="M621.0 207 L618.0 210 L621.0 213" fill="none" stroke="#777"/>
+<path d="M652.0 207 L649.0 210 L652.0 213" fill="none" stroke="#777"/>
+<path d="M683.0 207 L680.0 210 L683.0 213" fill="none" stroke="#777"/>
+<path d="M714.0 207 L711.0 210 L714.0 213" fill="none" stroke="#777"/>
+<path d="M745.0 207 L742.0 210 L745.0 213" fill="none" stroke="#777"/>
+<path d="M776.0 207 L773.0 210 L776.0 213" fill="none" stroke="#777"/>
+<path d="M807.0 207 L804.0 210 L807.0 213" fill="none" stroke="#777"/>
+<path d="M838.0 207 L835.0 210 L838.0 213" fill="none" stroke="#777"/>
+<path d="M869.0 207 L866.0 210 L869.0 213" fill="none" stroke="#777"/>
+<path d="M900.0 207 L897.0 210 L900.0 213" fill="none" stroke="#777"/>
+<path d="M931.0 207 L928.0 210 L931.0 213" fill="none" stroke="#777"/>
+<path d="M962.0 207 L959.0 210 L962.0 213" fill="none" stroke="#777"/>
+<path d="M993.0 207 L990.0 210 L993.0 213" fill="none" stroke="#777"/>
+<path d="M1024.0 207 L1021.0 210 L1024.0 213" fill="none" stroke="#777"/>
+<path d="M1055.0 207 L1052.0 210 L1055.0 213" fill="none" stroke="#777"/>
+<path d="M1086.0 207 L1083.0 210 L1086.0 213" fill="none" stroke="#777"/>
+<path d="M1117.0 207 L1114.0 210 L1117.0 213" fill="none" stroke="#777"/>
+<path d="M1148.0 207 L1145.0 210 L1148.0 213" fill="none" stroke="#777"/>
+<path d="M1179.0 207 L1176.0 210 L1179.0 213" fill="none" stroke="#777"/>
+<path d="M1210.0 207 L1207.0 210 L1210.0 213" fill="none" stroke="#777"/>
+<path d="M1241.0 207 L1238.0 210 L1241.0 213" fill="none" stroke="#777"/>
+<path d="M1272.0 207 L1269.0 210 L1272.0 213" fill="none" stroke="#777"/>
+<path d="M1303.0 207 L1300.0 210 L1303.0 213" fill="none" stroke="#777"/>
+<path d="M1334.0 207 L1331.0 210 L1334.0 213" fill="none" stroke="#777"/>
+<path d="M1365.0 207 L1362.0 210 L1365.0 213" fill="none" stroke="#777"/>
+<path d="M1396.0 207 L1393.0 210 L1396.0 213" fill="none" stroke="#777"/>
+<path d="M1427.0 207 L1424.0 210 L1427.0 213" fill="none" stroke="#777"/>
+<rect x="1345.5" y="204.0" width="109.5" height="12.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<rect x="1345.5" y="199.0" width="70.9" height="22.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<text x="1400.2" y="194.0" font-size="9" text-anchor="middle" fill="#000">exon 1</text>
+<rect x="1073.3" y="204.0" width="172.0" height="12.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<rect x="1073.3" y="199.0" width="172.0" height="22.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<text x="1159.3" y="194.0" font-size="9" text-anchor="middle" fill="#000">exon 2</text>
+<rect x="215.0" y="204.0" width="202.8" height="12.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<rect x="318.3" y="199.0" width="99.5" height="22.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<text x="316.4" y="194.0" font-size="9" text-anchor="middle" fill="#000">exon 3</text>
+<text x="215.0" y="234.0" font-size="9" text-anchor="start" fill="#000">inter-residue 5,225,463</text>
+<text x="1455.0" y="234.0" font-size="9" text-anchor="end" fill="#000">5,227,071</text>
+<text x="215.0" y="245.0" font-size="9" text-anchor="start" fill="#000">residue 5,225,464</text>
+<text x="1455.0" y="245.0" font-size="9" text-anchor="end" fill="#000">5,227,071</text>
+<rect x="215.0" y="256.0" width="1240.0" height="24.0" fill="#e9e9e9" stroke="none" stroke-width="1"/>
+<circle cx="645.0" cy="268.0" r="8" fill="none" stroke="#000" stroke-width="1.8" stroke-dasharray="19 6"/>
+<text x="661.0" y="272.0" font-size="11" text-anchor="start" fill="#333">reverse complement: read the other strand, so left and right swap</text>
+<text x="165.0" y="330.0" font-size="12" text-anchor="end" fill="#000" font-weight="bold">HBB, gene direction</text>
+<text x="165.0" y="343.0" font-size="10" text-anchor="end" fill="#555">5' to 3'</text>
+<line x1="215.0" y1="326.0" x2="1455.0" y2="326.0" stroke="#000" stroke-width="1.5"/>
+<path d="M243.0 323 L246.0 326 L243.0 329" fill="none" stroke="#777"/>
+<path d="M274.0 323 L277.0 326 L274.0 329" fill="none" stroke="#777"/>
+<path d="M305.0 323 L308.0 326 L305.0 329" fill="none" stroke="#777"/>
+<path d="M336.0 323 L339.0 326 L336.0 329" fill="none" stroke="#777"/>
+<path d="M367.0 323 L370.0 326 L367.0 329" fill="none" stroke="#777"/>
+<path d="M398.0 323 L401.0 326 L398.0 329" fill="none" stroke="#777"/>
+<path d="M429.0 323 L432.0 326 L429.0 329" fill="none" stroke="#777"/>
+<path d="M460.0 323 L463.0 326 L460.0 329" fill="none" stroke="#777"/>
+<path d="M491.0 323 L494.0 326 L491.0 329" fill="none" stroke="#777"/>
+<path d="M522.0 323 L525.0 326 L522.0 329" fill="none" stroke="#777"/>
+<path d="M553.0 323 L556.0 326 L553.0 329" fill="none" stroke="#777"/>
+<path d="M584.0 323 L587.0 326 L584.0 329" fill="none" stroke="#777"/>
+<path d="M615.0 323 L618.0 326 L615.0 329" fill="none" stroke="#777"/>
+<path d="M646.0 323 L649.0 326 L646.0 329" fill="none" stroke="#777"/>
+<path d="M677.0 323 L680.0 326 L677.0 329" fill="none" stroke="#777"/>
+<path d="M708.0 323 L711.0 326 L708.0 329" fill="none" stroke="#777"/>
+<path d="M739.0 323 L742.0 326 L739.0 329" fill="none" stroke="#777"/>
+<path d="M770.0 323 L773.0 326 L770.0 329" fill="none" stroke="#777"/>
+<path d="M801.0 323 L804.0 326 L801.0 329" fill="none" stroke="#777"/>
+<path d="M832.0 323 L835.0 326 L832.0 329" fill="none" stroke="#777"/>
+<path d="M863.0 323 L866.0 326 L863.0 329" fill="none" stroke="#777"/>
+<path d="M894.0 323 L897.0 326 L894.0 329" fill="none" stroke="#777"/>
+<path d="M925.0 323 L928.0 326 L925.0 329" fill="none" stroke="#777"/>
+<path d="M956.0 323 L959.0 326 L956.0 329" fill="none" stroke="#777"/>
+<path d="M987.0 323 L990.0 326 L987.0 329" fill="none" stroke="#777"/>
+<path d="M1018.0 323 L1021.0 326 L1018.0 329" fill="none" stroke="#777"/>
+<path d="M1049.0 323 L1052.0 326 L1049.0 329" fill="none" stroke="#777"/>
+<path d="M1080.0 323 L1083.0 326 L1080.0 329" fill="none" stroke="#777"/>
+<path d="M1111.0 323 L1114.0 326 L1111.0 329" fill="none" stroke="#777"/>
+<path d="M1142.0 323 L1145.0 326 L1142.0 329" fill="none" stroke="#777"/>
+<path d="M1173.0 323 L1176.0 326 L1173.0 329" fill="none" stroke="#777"/>
+<path d="M1204.0 323 L1207.0 326 L1204.0 329" fill="none" stroke="#777"/>
+<path d="M1235.0 323 L1238.0 326 L1235.0 329" fill="none" stroke="#777"/>
+<path d="M1266.0 323 L1269.0 326 L1266.0 329" fill="none" stroke="#777"/>
+<path d="M1297.0 323 L1300.0 326 L1297.0 329" fill="none" stroke="#777"/>
+<path d="M1328.0 323 L1331.0 326 L1328.0 329" fill="none" stroke="#777"/>
+<path d="M1359.0 323 L1362.0 326 L1359.0 329" fill="none" stroke="#777"/>
+<path d="M1390.0 323 L1393.0 326 L1390.0 329" fill="none" stroke="#777"/>
+<path d="M1421.0 323 L1424.0 326 L1421.0 329" fill="none" stroke="#777"/>
+<rect x="215.0" y="320.0" width="109.5" height="12.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<rect x="253.6" y="315.0" width="70.9" height="22.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<text x="269.8" y="310.0" font-size="9" text-anchor="middle" fill="#000">exon 1</text>
+<rect x="424.8" y="320.0" width="172.0" height="12.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<rect x="424.8" y="315.0" width="172.0" height="22.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<text x="510.7" y="310.0" font-size="9" text-anchor="middle" fill="#000">exon 2</text>
+<rect x="1252.2" y="320.0" width="202.8" height="12.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<rect x="1252.2" y="315.0" width="99.5" height="22.0" fill="#d1bcd2" stroke="#000" stroke-width="1"/>
+<text x="1353.6" y="310.0" font-size="9" text-anchor="middle" fill="#000">exon 3</text>
+<polygon points="215.0,339.0 324.5,339.0 624.4,407.0 450.6,407.0" fill="#f1eaf3"/>
+<polygon points="424.8,339.0 596.7,339.0 897.4,407.0 624.4,407.0" fill="#f1eaf3"/>
+<polygon points="1252.2,339.0 1455.0,339.0 1219.4,407.0 897.4,407.0" fill="#f1eaf3"/>
+<text x="165.0" y="422.0" font-size="12" text-anchor="end" fill="#000" font-weight="bold">RNA, to scale</text>
+<text x="165.0" y="435.0" font-size="10" text-anchor="end" fill="#555">NM_000518.5</text>
+<text x="165.0" y="448.0" font-size="10" text-anchor="end" fill="#555">628 nt</text>
+<rect x="450.6" y="412.0" width="173.8" height="12.0" fill="#d1bcd2" stroke="#000" stroke-width="0.8"/>
+<rect x="624.4" y="412.0" width="273.0" height="12.0" fill="#d1bcd2" stroke="#000" stroke-width="0.8"/>
+<rect x="897.4" y="412.0" width="322.0" height="12.0" fill="#d1bcd2" stroke="#000" stroke-width="0.8"/>
+<rect x="511.8" y="407.0" width="112.6" height="22.0" fill="#d1bcd2" stroke="#000" stroke-width="0.8"/>
+<rect x="624.4" y="407.0" width="273.0" height="22.0" fill="#d1bcd2" stroke="#000" stroke-width="0.8"/>
+<rect x="897.4" y="407.0" width="157.9" height="22.0" fill="#d1bcd2" stroke="#000" stroke-width="0.8"/>
+<text x="507.8" y="442.0" font-size="9.5" text-anchor="end" fill="#000">start 50</text>
+<text x="1059.4" y="442.0" font-size="9.5" text-anchor="start" fill="#000">stop 494</text>
+<polygon points="511.8,429.0 1051.7,429.0 1051.7,488.0 511.8,488.0" fill="#f4f4f4"/>
+<text x="165.0" y="500.0" font-size="12" text-anchor="end" fill="#000" font-weight="bold">Protein, to scale</text>
+<text x="165.0" y="513.0" font-size="10" text-anchor="end" fill="#555">NP_000509.1</text>
+<text x="165.0" y="526.0" font-size="10" text-anchor="end" fill="#555">147 aa</text>
+<rect x="511.8" y="488.0" width="539.9" height="16.0" fill="#d9d9d9" stroke="#666" stroke-width="1"/>
+<line x1="511.8" y1="504.0" x2="511.8" y2="508.0" stroke="#666" stroke-width="1"/>
+<text x="511.8" y="518.0" font-size="9" text-anchor="middle" fill="#000">0</text>
+<line x1="603.6" y1="504.0" x2="603.6" y2="508.0" stroke="#666" stroke-width="1"/>
+<text x="603.6" y="518.0" font-size="9" text-anchor="middle" fill="#000">25</text>
+<line x1="695.4" y1="504.0" x2="695.4" y2="508.0" stroke="#666" stroke-width="1"/>
+<text x="695.4" y="518.0" font-size="9" text-anchor="middle" fill="#000">50</text>
+<line x1="787.3" y1="504.0" x2="787.3" y2="508.0" stroke="#666" stroke-width="1"/>
+<text x="787.3" y="518.0" font-size="9" text-anchor="middle" fill="#000">75</text>
+<line x1="879.1" y1="504.0" x2="879.1" y2="508.0" stroke="#666" stroke-width="1"/>
+<text x="879.1" y="518.0" font-size="9" text-anchor="middle" fill="#000">100</text>
+<line x1="970.9" y1="504.0" x2="970.9" y2="508.0" stroke="#666" stroke-width="1"/>
+<text x="970.9" y="518.0" font-size="9" text-anchor="middle" fill="#000">125</text></svg>

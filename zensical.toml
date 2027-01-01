@@ -51,6 +51,7 @@ nav = [
       ] },
       { "Development and contributing" = "tools/gkm-toolkit/development.md" },
     ] },
+    { "Sequence illustration skills" = "tools/illustration-skills.md" },
   ] },
   { "User Stories" = [
     "user-stories/index.md",
